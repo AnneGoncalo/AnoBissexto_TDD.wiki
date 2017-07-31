@@ -15,5 +15,5 @@ Caso de uso: EhBissexto
 | 2  | 5        | 2011      | False          |
 | 3  | 6        | 200       | False          |
 | 4  | 1 e 3    | 1600      | True           |
-| 5  | 4        | -1732     | Exception      |
+| 5  | 4        | -1732     | False          |
 
